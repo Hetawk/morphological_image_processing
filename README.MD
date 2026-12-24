@@ -1,5 +1,7 @@
 # Morphological Image Processing
 
+![Preview of morphological_image_processing](docs/preview.webp)
+
 This project demonstrates the implementation and analysis of morphological operations such as dilation, erosion, opening, and closing on various images.
 
 ## Objective
